@@ -1,0 +1,10 @@
+{
+    "cities": [
+        "Saint_Petersburg",
+        "London",
+        "Paris",
+        "Madrid"
+    ],
+    "refresh_rate_sec" : -50,
+    "forecast_days" : -2
+}
